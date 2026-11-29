@@ -1,0 +1,46 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "primitive": {
+    "color": {
+      "bench":  { "$value": "#e3e6dd", "$type": "color" },
+      "bench-2": { "$value": "#f4f5ef", "$type": "color" },
+      "grid":   { "$value": "#cdd1c4", "$type": "color" },
+      "ink":    { "$value": "#12140f", "$type": "color" },
+      "night":  { "$value": "#0e100c", "$type": "color" },
+      "mute":   { "$value": "#5b6054", "$type": "color" },
+      "stamp":  { "$value": "#d92d12", "$type": "color" },
+      "pass":   { "$value": "#0e7c43", "$type": "color" },
+      "hi":     { "$value": "#f6e34a", "$type": "color" },
+      "mint":   { "$value": "#a6e8c6", "$type": "color" },
+      "sky":    { "$value": "#ace0ff", "$type": "color" },
+      "peach":  { "$value": "#ffbb92", "$type": "color" },
+      "coral":  { "$value": "#ff9d85", "$type": "color" },
+      "tape":   { "$value": "#b9d0fb", "$type": "color" }
+    },
+    "font": {
+      "display": { "$value": "'Bricolage Grotesque', 'Arial Narrow', Arial, sans-serif", "$type": "fontFamily" },
+      "mono":    { "$value": "'JetBrains Mono', ui-monospace, Consolas, monospace", "$type": "fontFamily" },
+      "hand":    { "$value": "'Kalam', 'Segoe Print', cursive", "$type": "fontFamily" }
+    }
+  },
+  "semantic": {
+    "color": {
+      "bg":         { "$value": "{primitive.color.bench}", "$type": "color" },
+      "bg-raised":  { "$value": "{primitive.color.bench-2}", "$type": "color" },
+      "bg-dark":    { "$value": "{primitive.color.night}", "$type": "color" },
+      "text":       { "$value": "{primitive.color.ink}", "$type": "color" },
+      "text-muted": { "$value": "{primitive.color.mute}", "$type": "color" },
+      "accent":     { "$value": "{primitive.color.stamp}", "$type": "color" },
+      "ok":         { "$value": "{primitive.color.pass}", "$type": "color" }
+    }
+  },
+  "component": {
+    "button": {
+      "bg": { "$value": "{primitive.color.ink}", "$type": "color" },
+      "fg": { "$value": "{primitive.color.bench}", "$type": "color" }
+    },
+    "tile": {
+      "border": { "$value": "{primitive.color.ink}", "$type": "color" }
+    }
+  }
+}

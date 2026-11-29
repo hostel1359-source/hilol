@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.taste-skill/chrome-*
+shots/
+a11y-reports/

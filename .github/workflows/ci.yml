@@ -1,0 +1,27 @@
+name: Portfolio Quality Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify required design system and portfolio files
+        run: |
+          test -f index.html
+          test -f assets/design-tokens.css
+          test -f assets/design-tokens.json
+          test -f assets/styles.css
+          test -f assets/app.js
+          test -f docs/brand-guidelines.md
+          test -f docs/art-direction.md

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manvesh (@mnvvshu) · Verification systems for AI coding agents</title>
+  <meta name="description" content="Manvesh builds verification systems for AI coding agents, sandboxed execution queues, Tor pools and Windows tools. Walk through four doors: about, the project gallery, skills, and a message desk.">
+  <meta name="theme-color" content="#e9e8df">
+  <meta property="og:title" content="Manvesh (@mnvvshu) · Verification systems for AI coding agents">
+  <meta property="og:description" content="Four doors: about me, a rotating gallery of nine repos, a keyboard of skills, and a message desk.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/mnvvshu">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d92d12'/%3E%3Cpath d='M6 24V8h4l6 9 6-9h4v16h-4V15l-6 9-6-9v9z' fill='%23fff'/%3E%3C/svg%3E">
+  <script>
+    /* Decide before first paint whether the boot screen runs. No JS = no loader. */
+    (function () {
+      var d = document.documentElement;
+      try {
+        var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var seen = sessionStorage.getItem('mnvv-seen') === '1';
+        if (!reduce && !seen) {
+          d.classList.add('boot');
+          setTimeout(function () { d.classList.remove('boot'); d.classList.add('entered'); }, 4500);
+        } else { d.classList.add('entered'); }
+      } catch (e) { d.classList.add('entered'); }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&amp;family=Cabin+Sketch:wght@400;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/design-tokens.css">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/rooms.css">
+  <noscript><style>#loader{display:none!important}.tile,.stamp,.door{opacity:1!important}</style></noscript>
+</head>
+<body>
+  <!-- hand-drawn wobble, reused by every sketchy outline -->
+  <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="rough" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+      <filter id="rough2" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+    </defs>
+  </svg>
+
+  <!-- boot screen -->
+  <div id="loader" aria-hidden="true">
+    <div class="lcard">
+      <div class="lhd"><span class="ldots"><i></i><i></i><i></i></span><span>MNVV.LAB</span><span>v2</span></div>
+      <div class="lname">MANVESH</div>
+      <ol class="lboot" id="lboot"></ol>
+      <div class="lbar"><i id="lbar"></i></div>
+      <div class="lcount" id="lcount">0%</div>
+    </div>
+  </div>
+
+  <!-- door transition -->
+  <div class="fx" id="fx" aria-hidden="true">
+    <div class="fx-card">
+      <p class="fx-no" id="fxNo">room 1</p>
+      <p class="fx-title" id="fxTitle">About me</p>
+      <p class="fx-sub" id="fxSub">who is here</p>
+    </div>
+  </div>
+
+  <div class="cur" id="cur" aria-hidden="true"><i class="dot"></i><i class="ring"><span id="curl"></span></i></div>
+
+  <a href="#main" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="status">
+    <a class="s-name" href="#top"><i aria-hidden="true"></i>manvesh <em>@mnvvshu</em></a>
+    <div class="s-line">
+      <p class="visually-hidden">Builds systems that check the AI agent.</p>
+      <span id="sline" aria-hidden="true">Four doors. Pick one.</span>
+    </div>
+    <div class="s-run" role="progressbar" aria-label="Page scroll progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="srun">
+      <span class="s-run-label"><b id="srunN">0</b>/20 passing</span>
+      <span class="s-run-bar" id="srunBar" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <nav class="dock" aria-label="Rooms" id="dock">
+    <a href="#top" data-sec="top">hall</a>
+    <a href="#about" data-sec="about">about</a>
+    <a href="#work" data-sec="work">work</a>
+    <a href="#skills" data-sec="skills">skills</a>
+    <a href="#knock" data-sec="knock">knock</a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ================= THE HALL ================= -->
+    <section class="hall paper" id="top" aria-labelledby="name">
+      <div class="wrap hall-in">
+        <div class="hero-meta">
+          <span class="mono">THE HALL / 4 DOORS</span>
+          <span class="hand hint">pull the letters, they bounce back</span>
+          <span class="mono">artificial ill.</span>
+        </div>
+
+        <h1 class="name" id="name" aria-label="Manvesh">
+          <span class="tile t1" style="--i:0;--r:-2deg" aria-hidden="true" data-cur="drag">M</span>
+          <span class="tile t2" style="--i:1;--r:1.5deg" aria-hidden="true" data-cur="drag">A</span>
+          <span class="tile t3" style="--i:2;--r:-1deg" aria-hidden="true" data-cur="drag">N</span>
+          <span class="tile t4" style="--i:3;--r:2deg" aria-hidden="true" data-cur="drag">V</span>
+          <span class="tile t5" style="--i:4;--r:-1.5deg" aria-hidden="true" data-cur="drag">E</span>
+          <span class="tile t6" style="--i:5;--r:1deg" aria-hidden="true" data-cur="drag">S</span>
+          <span class="tile t7" style="--i:6;--r:-2.5deg" aria-hidden="true" data-cur="drag">H</span>
+        </h1>
+
+        <div class="hall-line">
+          <p class="lead">I build verification systems for AI coding agents, and the sandboxes, queues and Windows tools around them.</p>
+          <p class="hall-hint hand" aria-hidden="true">pick a door, any door <span class="arrow">&#8595;</span></p>
+        </div>
+
+        <ul class="doors" id="doors" role="list"></ul>
+        <noscript>
+          <ul>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#work">The gallery</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#knock">Leave a message</a></li>
+          </ul>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ================= ROOM 1: ABOUT ================= -->
+    <section class="sec room room-about paper" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-top"><span class="room-no">room 1</span><button type="button" class="exit" data-exit>&larr; Back to the hall</button></div>
+          <h2 id="about-h" tabindex="-1">About me</h2>
+          <p class="sec-sub">A page from the notebook, then what I'm working on, then the story so far.</p>
+        </header>
+
+        <div class="book">
+          <div class="pg l">
+            <div class="runner"><span>01 &middot; HELLO</span><span>FIELD NOTES</span></div>
+            <p class="hi-hand">hello, I'm</p>
+            <h3>Manvesh.</h3>
+            <p>I build verification systems for AI coding agents, and the sandboxes, queues and Windows tools around them.</p>
+            <p>Nine public repos since March 2026: tools that check what an AI claims, contain what it runs, and undo what it changes.</p>
+            <p class="margin hand">GitHub bio: &ldquo;artificial ill.&rdquo;</p>
+          </div>
+          <div class="spine" aria-hidden="true"></div>
+          <div class="pg r">
+            <div class="runner"><span>02 &middot; CHECKLIST</span><span>KEEP SCROLLING</span></div>
+            <ul class="check" id="checkList">
+              <li class="y">9 public repositories</li>
+              <li class="y">TypeScript, Go, Python, Rust and Batch</li>
+              <li class="y">Six repos created in eight days, 26 Sep to 3 Oct 2026</li>
+              <li class="y">Sandboxes, queues, Tor pools, MCP servers, Windows tuners</li>
+              <li class="y">Latest: AutoForge, 17 Nov 2026</li>
+              <li class="open"><a href="#knock">Your idea. Knock on the last door.</a></li>
+            </ul>
+            <div class="facts" id="aboutFacts" hidden></div>
+            <figure class="pola" style="--r:3deg">
+              <img src="https://avatars.githubusercontent.com/u/269957527?v=4" alt="Manvesh, GitHub profile photo" width="150" height="150" fetchpriority="high">
+              <figcaption class="hand">@mnvvshu</figcaption>
+              <i class="tape" aria-hidden="true"></i>
+            </figure>
+          </div>
+        </div>
+
+        <h3 class="sub-h">Pinned to the board</h3>
+        <div class="pinboard" id="pin">
+          <div class="note pn" style="--r:-3deg;--nc:var(--p-hi)" data-drag tabindex="0" role="group" aria-roledescription="draggable note" aria-label="Note: kill a worker mid-job and another reclaims it. Arrow keys move it.">
+            <i class="pin" aria-hidden="true"></i><p class="hand">kill -9 a worker mid-job. another one reclaims it. runs once.</p><span class="mono tag">ForgeQueue</span>
+          </div>
+          <div class="note pn" style="--r:2deg;--nc:var(--p-mint)" data-drag tabindex="0" role="group" aria-roledescription="draggable note" aria-label="Note: 200 Tor ports, one Go binary. Arrow keys move it.">
+            <i class="pin" aria-hidden="true"></i><p class="hand">200 Tor ports, one Go binary. 9050 to 9249.</p><span class="mono tag">TorProxy</span>
+          </div>
+          <div class="note pn" style="--r:-1.5deg;--nc:var(--p-sky)" data-drag tabindex="0" role="group" aria-roledescription="draggable note" aria-label="Note: every agent is an untrusted collaborator. Arrow keys move it.">
+            <i class="pin" aria-hidden="true"></i><p class="hand">every agent is an untrusted collaborator.</p><span class="mono tag">HydraHarness</span>
+          </div>
+          <div class="note pn" style="--r:3deg;--nc:var(--p-peach)" data-drag tabindex="0" role="group" aria-roledescription="draggable note" aria-label="Note: promises no FPS gains. Arrow keys move it.">
+            <i class="pin" aria-hidden="true"></i><p class="hand">&ldquo;promises no FPS gains.&rdquo; a tuner that says what it won't do.</p><span class="mono tag">wintuner</span>
+          </div>
+          <div class="stamp" aria-hidden="true"><span>untrusted</span><b>verified</b></div>
+        </div>
+
+        <h3 class="sub-h">The story so far</h3>
+        <p class="sec-sub story-sub">From 26 September to 3 October 2026 the GitHub API shows six repositories created. Dates are each repo's creation date.</p>
+        <ol class="log" id="logList"><li class="log-fill" aria-hidden="true"></li></ol>
+      </div>
+    </section>
+
+    <!-- ================= ROOM 2: WORK ================= -->
+    <section class="sec sec-dark room room-work" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-top"><span class="room-no">room 2</span><button type="button" class="exit" data-exit>&larr; Back to the hall</button></div>
+          <h2 id="work-h" tabindex="-1">The gallery</h2>
+          <p class="sec-sub">Nine repos hang on a ring. Drag it, press the arrow keys, or tab between frames. Press the front frame to open its notes.</p>
+        </header>
+
+        <div class="gal" id="gal" role="group" aria-roledescription="carousel" aria-label="Project gallery with nine repositories">
+          <div class="ring" id="ring"></div>
+        </div>
+        <div class="gal-bar">
+          <button type="button" class="btn btn-line btn-sm btn-onDark" id="galPrev">Previous</button>
+          <p class="gal-info" id="galInfo" aria-live="polite"></p>
+          <button type="button" class="btn btn-line btn-sm btn-onDark" id="galNext">Next</button>
+          <button type="button" class="btn btn-hi btn-sm" id="galOpen">Open the notes</button>
+        </div>
+
+        <h3 class="sub-h sub-h-light">The numbers</h3>
+        <p class="sec-sub">One real number from each repo, taken from its README.</p>
+        <ul class="bento" id="bento" role="list"></ul>
+
+        <h3 class="sub-h sub-h-light">Try them</h3>
+        <p class="sec-sub">Commands copied straight from the READMEs. Press a line to copy it.</p>
+        <div class="term">
+          <div class="term-bar">
+            <span class="ldots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="term-tabs" role="tablist" aria-label="Repository commands" id="runTabs"></div>
+          </div>
+          <div class="term-body" id="runBody" role="tabpanel"></div>
+        </div>
+        <p class="visually-hidden" id="toast" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ================= ROOM 3: SKILLS ================= -->
+    <section class="sec room room-skills paper" id="skills" aria-labelledby="skills-h">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-top"><span class="room-no">room 3</span><button type="button" class="exit" data-exit>&larr; Back to the hall</button></div>
+          <h2 id="skills-h" tabindex="-1">Skills</h2>
+          <p class="sec-sub">A keyboard of what I use. Press a key to see which repos prove it.</p>
+        </header>
+
+        <div class="kb" id="kb" role="group" aria-label="Skills keyboard"></div>
+        <div class="skill-panel" id="skillPanel" aria-live="polite"></div>
+
+        <h3 class="sub-h">Languages, by repo count</h3>
+        <figure class="langbar" aria-label="Repositories by primary language">
+          <div class="langbar-bar" id="langBar"></div>
+          <ul class="langbar-key" id="langKey" role="list"></ul>
+        </figure>
+
+        <h3 class="sub-h">House rules</h3>
+        <ul class="rules" role="list">
+          <li><p class="hand">verify before you trust</p><p>Agents are untrusted collaborators. Tests, mutation checks and evidence come before a claim counts. <span class="mono">HydraHarness</span></p></li>
+          <li><p class="hand">make failure recoverable</p><p>Jobs are re-queued, changes have a restore, UI edits have a rollback. <span class="mono">ForgeQueue, wintuner, atelierMCP</span></p></li>
+          <li><p class="hand">keep it on the machine</p><p>Local-first by default, loopback-only listeners, approval before anything writes or runs. <span class="mono">DevOS, TorProxy</span></p></li>
+          <li><p class="hand">say what it won't do</p><p>The tuner promises no FPS gains. The scanner rejects almost everything. Limits are written down. <span class="mono">wintuner, scanner</span></p></li>
+        </ul>
+
+        <h3 class="sub-h">How the pieces fit</h3>
+        <p class="sec-sub">Five of the nine are one pipeline for trusting AI code. Pick a stage, or run the loop once.</p>
+        <div class="loop-top">
+          <button type="button" class="btn btn-hi" id="loopRun">Run the loop</button>
+          <p class="mono loop-note" id="loopNote">Stage 1 of 5</p>
+        </div>
+        <div class="loop-track" id="loopTrack">
+          <div class="loop-rail" aria-hidden="true"><i id="loopPacket"></i></div>
+          <div class="loop-tabs" role="tablist" aria-label="Pipeline stages" id="loopTabs"></div>
+        </div>
+        <div class="loop-panel" id="loopPanel" role="tabpanel" aria-live="polite"></div>
+        <p class="loop-off">The other four, <b>TorProxy</b>, <b>solana-memecoin-scanner</b>, <b>wintuner</b> and <b>PotatoBoost</b>, are the systems side: a Tor pool supervisor, an on-chain scanner and two Windows tuners.</p>
+      </div>
+    </section>
+
+    <!-- ================= ROOM 4: KNOCK ================= -->
+    <section class="sec room room-knock" id="knock" aria-labelledby="knock-h">
+      <div class="wrap">
+        <header class="room-head">
+          <div class="room-top"><span class="room-no">room 4</span><button type="button" class="exit exit-light" data-exit>&larr; Back to the hall</button></div>
+          <h2 id="knock-h" tabindex="-1">Knock, knock.</h2>
+          <p class="sec-sub knock-sub">Got an AI agent you don't trust, a system that keeps dying, or just a hello? Press the knocker, say which one, and I'll know what you're after.</p>
+        </header>
+
+        <div class="knock-grid">
+          <div class="kdoor" id="kdoor">
+            <div class="kdoor-room" aria-hidden="true"><p class="hand">come in.</p></div>
+            <div class="kdoor-leaf" id="kleaf">
+              <svg viewBox="0 0 240 340" aria-hidden="true" focusable="false"><g filter="url(#rough)">
+                <path d="M6 5 L234 9 L231 336 L4 333 Z" fill="#ffbb92" stroke="#12140f" stroke-width="6" stroke-linejoin="round"/>
+                <path d="M34 36 L112 34 L113 150 L33 152 Z M128 35 L206 37 L205 151 L127 150 Z M33 176 L113 175 L112 300 L34 301 Z M127 175 L206 176 L205 300 L128 301 Z" fill="none" stroke="#12140f" stroke-width="4" stroke-linejoin="round"/>
+              </g></svg>
+              <button type="button" class="knocker" id="knocker" aria-label="Knock on the door" data-cur="knock"><span aria-hidden="true"></span></button>
+            </div>
+          </div>
+
+          <form class="compose" id="compose" novalidate>
+            <p class="hand compose-hi" id="composeHi">who's there?</p>
+            <fieldset>
+              <legend>What brings you here?</legend>
+              <div class="opts" id="opts"></div>
+            </fieldset>
+            <label for="cName">Your name <span class="opt-note">(optional)</span></label>
+            <input id="cName" name="name" type="text" autocomplete="name">
+            <label for="cMsg">Your message <span class="opt-note">(edit it, it's yours)</span></label>
+            <textarea id="cMsg" name="msg" rows="7"></textarea>
+            <div class="compose-actions">
+              <button type="button" class="btn btn-solid" id="cCopy">Copy message</button>
+              <a class="btn btn-line" id="cMail" href="#" hidden>Email me</a>
+              <a class="btn btn-line" href="https://github.com/mnvvshu" target="_blank" rel="noopener noreferrer">Open my GitHub</a>
+            </div>
+            <p class="compose-note">There is no form server here, so nothing is sent from this page. Copy the message and send it where you like.</p>
+          </form>
+        </div>
+        <ul class="socials" id="socials" role="list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p class="mono">Manvesh &middot; @mnvvshu &middot; artificial ill.</p>
+      <p class="mono foot-note">Built from the GitHub API and the READMEs of its nine repos.</p>
+      <a href="#top" class="mono">Back to the hall</a>
+    </div>
+  </footer>
+
+  <!-- case study dialog -->
+  <dialog id="dlg" closedby="any" aria-labelledby="dlgTitle">
+    <header class="dlg-head">
+      <div>
+        <p class="mono dlg-kick" id="dlgKick"></p>
+        <h1 id="dlgTitle" class="dlg-title"></h1>
+      </div>
+      <form method="dialog"><button type="submit" class="btn btn-line btn-sm" autofocus>Close</button></form>
+    </header>
+    <div class="dlg-body">
+      <div class="dlg-art" id="dlgArt"></div>
+      <div class="dlg-text">
+        <p class="dlg-tag" id="dlgTag"></p>
+        <h2 class="dlg-h">The problem</h2>
+        <p id="dlgProblem"></p>
+        <h2 class="dlg-h">How it works</h2>
+        <ul id="dlgHow" class="dlg-list"></ul>
+        <div id="dlgCmdWrap">
+          <h2 class="dlg-h">Try it</h2>
+          <button type="button" class="cmd" id="dlgCmd" data-copy=""><code></code><span class="cmd-act">copy</span></button>
+        </div>
+        <ul class="chips" id="dlgChips" role="list"></ul>
+      </div>
+    </div>
+    <footer class="dlg-foot">
+      <div class="dlg-nav">
+        <button type="button" class="btn btn-line btn-sm" id="dlgPrev">Previous repo</button>
+        <button type="button" class="btn btn-line btn-sm" id="dlgNext">Next repo</button>
+      </div>
+      <a class="btn btn-solid btn-sm" id="dlgLink" href="https://github.com/mnvvshu" target="_blank" rel="noopener noreferrer">Open on GitHub</a>
+    </footer>
+  </dialog>
+
+  <script src="./assets/app.js" defer></script>
+  <script src="./assets/rooms.js" defer></script>
+</body>
+</html>

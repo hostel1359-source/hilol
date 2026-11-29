@@ -1,0 +1,63 @@
+/* ==========================================================================
+   FIELD LAB tokens — Primitive -> Semantic -> Component
+   M A N V E S H (@mnvvshu)
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* 1. PRIMITIVE */
+  --p-bench: #e9e8df;      /* sketchbook paper */
+  --p-bench-2: #f5f4ee;
+  --p-grid: #d0d0c4;
+  --p-ink: #12140f;
+  --p-night: #0e100c;
+  --p-mute: #5b6054;       /* 4.9:1 on bench */
+  --p-stamp: #d92d12;      /* white on it = 5.0:1 */
+  --p-pass: #0e7c43;       /* white on it = 5.2:1 */
+  --p-hi: #f6e34a;
+  --p-mint: #a6e8c6;
+  --p-sky: #ace0ff;
+  --p-peach: #ffbb92;
+  --p-coral: #ff9d85;
+  --p-tape: #b9d0fb;
+  --p-pen: #2347d6;        /* ballpoint blue for annotations; white on it = 7.5:1 */
+
+  --p-font-display: 'Bricolage Grotesque', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --p-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --p-font-hand: 'Patrick Hand', 'Segoe Print', 'Bradley Hand', cursive;
+  --p-font-sketch: 'Cabin Sketch', 'Patrick Hand', 'Arial Black', sans-serif;
+
+  --p-ease-out: cubic-bezier(.22, 1, .36, 1);
+  --p-ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+
+  /* 2. SEMANTIC */
+  --bg: var(--p-bench);
+  --bg-raised: var(--p-bench-2);
+  --bg-dark: var(--p-night);
+  --line: var(--p-grid);
+  --text: var(--p-ink);
+  --text-muted: var(--p-mute);
+  --text-on-dark: #e9ede1;
+  --accent: var(--p-stamp);
+  --ok: var(--p-pass);
+  --focus: #1f4fd8;        /* focus ring is blue so it never matches a fill */
+
+  --font-display: var(--p-font-display);
+  --font-body: var(--p-font-display);
+  --font-mono: var(--p-font-mono);
+  --font-hand: var(--p-font-hand);
+  --font-sketch: var(--p-font-sketch);
+
+  --wrap: 1240px;
+  --gut: clamp(1.25rem, 4vw, 3rem);
+  --status-h: 44px;
+
+  /* 3. COMPONENT */
+  --border: 2px solid var(--p-ink);
+  --shadow-hard: 5px 5px 0 var(--p-ink);
+  --radius-tile: 14px;
+  --radius-chip: 999px;
+  --btn-bg: var(--p-ink);
+  --btn-fg: var(--p-bench);
+}
